@@ -212,7 +212,7 @@ The name appears in `GAME_NAME` (`src/config.js`), the `<title>`s in the HTML fi
 
 ## Deploying
 
-It's live at [playragebait.vercel.app](https://playragebait.vercel.app), deployed by Vercel on every push to `main`. The game itself is static files on Vercel's CDN; only challenges use the two small functions in `api/`, which scale automatically. `vercel.json` sets the Vite build, the `dist/` output and the cache headers (hashed files in `assets/` are cached for a year, `sw.js` and the manifest are checked on every visit).
+It's live at [ragebait.brightkumedzro.com](https://ragebait.brightkumedzro.com), deployed by Vercel on every push to `main`. The game itself is static files on Vercel's CDN; only challenges use the two small functions in `api/`, which scale automatically. `vercel.json` sets the Vite build, the `dist/` output and the cache headers (hashed files in `assets/` are cached for a year, `sw.js` and the manifest are checked on every visit).
 
 The service worker loads the page network-first, so players get a new deploy on their next visit, and falls back to the cache when offline. The build stamps the cache name in `dist/sw.js` with a hash of the output (see `vite.config.js`), so each deploy gets a fresh cache and the old one is deleted.
 

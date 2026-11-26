@@ -1,7 +1,7 @@
 // Prints Ragebait's anonymous play counts from the live site: totals, retention, then a row per day.
-// Usage: node scripts/stats.mjs [days=30] [site=https://playragebait.vercel.app]
+// Usage: node scripts/stats.mjs [days=30] [site=https://ragebait.brightkumedzro.com]
 const days = Math.min(Number(process.argv[2]) || 30, 90);
-const site = (process.argv[3] || 'https://playragebait.vercel.app').replace(/\/$/, '');
+const site = (process.argv[3] || 'https://ragebait.brightkumedzro.com').replace(/\/$/, '');
 
 // 30 extra days, so day-30 retention has its starting days
 const res = await fetch(`${site}/api/stats?days=${days + 30}`);
